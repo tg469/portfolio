@@ -101,4 +101,4 @@ Using the calculated thermodynamic state properties and steady-state energy bala
 
 ## 5. Engineering Discussion
 
-The conversion from R-134a to R-1234yf results in a lower refrigeration Since R-1234yf has a lower refrigeration effect, the mass flow rate must increase by 33.65% to maintain the same cooling capacity. The compressor displacement must increase by 14.50%, and the expansion valve may need to be adjusted due to changes in flow rate and pressure. The compressor also requires more power, resulting in a lower COP and greater condenser heat rejection.
+Since R-1234yf has a lower refrigeration effect, the mass flow rate must increase by 33.65% to maintain the same cooling capacity. The compressor displacement must increase by 14.50%, and the expansion valve may need to be adjusted due to changes in flow rate and pressure. The compressor also requires more power, resulting in a lower COP and greater condenser heat rejection.
