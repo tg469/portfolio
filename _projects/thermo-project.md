@@ -55,7 +55,7 @@ The evaporator pressure is 3.73 bar absolute, and the condenser pressure is 13.0
 
 The thermodynamic properties were determined using the supplied R-1234yf property tables. The isentropic compressor outlet enthalpy was calculated by interpolating between saturated liquid and saturated vapor properties.
 
-![Pressure and state calculations](/assets/images/thermo-states.png)
+![]({{ site.baseurl }}/assets/images/thermo-states.png)
 
 ### R-1234yf State Properties
 
@@ -80,11 +80,11 @@ The isentropic compressor outlet is a saturated mixture, while the actual compre
 
 Using the calculated thermodynamic state properties and steady-state energy balances, I determined the refrigeration effect, required refrigerant mass flow rate, compressor power, cooling COP, condenser heat rejection, and compressor inlet volumetric flow rate.
 
-![System performance calculations](/assets/images/thermo-performance.png)
+![]({{ site.baseurl }}/assets/images/thermo-performance.png)
 
 ## 4. R-134a and R-1234yf Performance Comparison
 
-![Refrigerant comparison calculations](/assets/images/thermo-comparison.png)
+![]({{ site.baseurl }}/assets/images/thermo-comparison.png)
 
 | Quantity | R-134a Result | R-1234yf Result | Percent Change |
 |---|---:|---:|---:|
