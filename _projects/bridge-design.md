@@ -11,9 +11,10 @@ imagealt: bridge
 
 ## Project Overview
 
-The objective of this project is to design a lightweight pedestrian bridge while satisfying the required strength and deflection constraints.
+The objective of this project is to design a lightweight pedestrian bridge with the given parameters and factor of safety. The bridge must support pedestrians safely while minimizing the amount of
+material used in its construction.
 
-| Design Parameter | Requirement |
+| Given Parameter | Requirement |
 |---|---|
 | Span | 12 m |
 | Width | 2 m |
@@ -24,7 +25,7 @@ The objective of this project is to design a lightweight pedestrian bridge while
 
 ## Initial Design
 
-I chose a variable-height Warren truss with four panels. Since the bending moment is greatest at the center of the bridge, increasing the height toward the center reduces the chord forces.
+I chose a Warren truss as my initial design with uniform height. I then iterated on the design and chose variable-heights for the Warren truss with four bottom chords. Since the bending moment is greatest at the center of the bridge, increasing the height toward the center reduces the chord forces.
 
 ## Truss Geometry
 
@@ -40,13 +41,13 @@ The 30 kN pedestrian load is distributed equally between the two trusses. Each t
 
 ## Member Force Analysis
 
-The method of joints was used to determine the internal member forces. Symmetry was used to simplify the calculations.
+I used the method of joints to determine the internal member forces. Symmetry was used to simplify the calculations.
 
 ![Member Forces]({{ site.baseurl }}/assets/images/bridge/05-member-force-analysis.png)
 
 ## Material Selection
 
-Titanium was selected because of its high strength-to-weight ratio.
+I chose Titanium as the material because of its high strength-to-weight ratio.
 
 | Material Property | Value |
 |---|---|
@@ -59,7 +60,7 @@ Titanium was selected because of its high strength-to-weight ratio.
 
 ## Vertical Deflection Analysis
 
-The unit-load method was used to determine the vertical deflection at the center of the bridge. A virtual downward unit load was applied at joint C, and the resulting member forces were calculated.
+I used the unit-load method to determine the vertical deflection at the center of the bridge. A virtual downward unit load was applied at joint C, and the resulting member forces were calculated.
 
 ![Unit Load Analysis]({{ site.baseurl }}/assets/images/bridge/07-unit-load-analysis.png)
 
@@ -69,13 +70,11 @@ The individual member contributions were calculated while leaving the cross-sect
 
 ## Cross-Section Selection
 
-Solid circular cross sections were selected for all members. To simplify construction and analysis, all members were assigned the same diameter.
+I chose solid circular cross sections for all members. To simplify construction and analysis, all members were given the same diameter.
 
 The minimum cross-sectional area was determined using the factor of safety and deflection constraints. Deflection was found to be the controlling constraint.
 
 ![Area Calculations]({{ site.baseurl }}/assets/images/bridge/09-minimum-area-checks.png)
-
-## Self-Weight Calculations
 
 ## Self-Weight Calculations
 
@@ -119,11 +118,9 @@ d = 7.516 mm
 | Selected diameter | 7.52 mm |
 | Actual cross-sectional area | 44.415 mm² |
 | Estimated final deflection | 24.974 mm |
-| Total mass of both trusses | 18.80 kg |
 
 ![Final Calculations]({{ site.baseurl }}/assets/images/bridge/10-area-selection-and-mass.png)
 
-## Final Design
 ## Final Truss Design
 
 The final design consists of two identical variable-height Warren trusses constructed from solid circular titanium members with a diameter of 7.52 mm.
@@ -132,6 +129,4 @@ The final design consists of two identical variable-height Warren trusses constr
 
 ## Conclusion
 
-The variable-height Warren truss was designed to reduce material usage while maintaining sufficient strength and stiffness. The final diameter was selected based on the deflection constraint, factor of safety, and consideration of member self-weight.
-
-Using identical circular cross sections simplifies manufacturing and assembly. 
+The variable-height Warren truss was designed to reduce material usage while maintaining sufficient strength. The final diameter was selected based on the deflection constraint, factor of safety, and consideration of member self-weight. Using identical circular cross sections makes construction more efficient.
