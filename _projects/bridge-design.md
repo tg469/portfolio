@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Bridge Design
-description: Designing a cost effective bridge using the given requirements and factor of safety.
+description: Designing a lightweight pedestrian bridge using the given requirements and factor of safety.
 technologies:
   - Statics and Mechanics of Solids
 featured: true
@@ -25,7 +25,7 @@ material used in its construction.
 
 ## Initial Design
 
-I chose a Warren truss as my initial design with uniform height. I then iterated on the design and chose variable-heights for the Warren truss with four bottom chords. Since the bending moment is greatest at the center of the bridge, increasing the height toward the center reduces the chord forces.
+I chose a Warren truss as my initial design with uniform height. I then iterated on the design and chose variable height for the Warren truss with four bottom chords. Since the bending moment is greatest at the center of the bridge, increasing the height toward the center reduces the chord forces.
 
 ## Truss Geometry
 
